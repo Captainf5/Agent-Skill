@@ -1,10 +1,10 @@
 # 发行说明
 
-更新时间：2026-11-02。
+最近更新于2026-12-25。
 
-本轮在原有bclaw与crb-doc-review基础上新增三项：
+以下三项与 bclaw、crb-doc-review 一起维护。
 
-- bobo-prompt-master：本机3.0.0来源，提示词编写、优化、拓展与参考资料。
+- [bobo-prompt-master 4.0.0](bobo-prompt-master/README.md) 于2026-12-25更新。采用说、问、定，保留原42条参考指令和六条逐字引用。
 - bobo-mining：本机未声明版本号的来源，场景访谈、需求文档、归档参考。
 - bobo-sales：本机2.0.0来源，商机研判、模板、框架与评分脚本。
 

@@ -9,7 +9,7 @@
 | 你的问题 | Skill | 交付什么 |
 |---|---|---|
 | 我不知道哪些工作值得交给AI | [场景挖掘 · bobo-mining](bobo-mining/SKILL.md) | 任务盘点、场景优先级、一个TOP1场景的轻量PRD |
-| Agent总是理解偏、做不稳 | [提示词大师 · bobo-prompt-master](bobo-prompt-master/SKILL.md) | 可复制提示词、资料与权限建议、质检标准 |
+| Agent总是理解偏、做不稳 | [提示词大师 · bobo-prompt-master](bobo-prompt-master/SKILL.md) | 用说、问、定写出可复制的指令，按样例验收 |
 | 这单值不值得跟，下一步怎么推进 | [销售参谋 · bobo-sales](bobo-sales/SKILL.md) | 商机诊断、决策链、拜访问题与下一步动作 |
 | 新Agent缺少角色和工作流程 | [Agent员工化 · bclaw](bclaw/SKILL.md) | 角色定义、流程、反馈与逐步授权的工作方式 |
 | 正式材料交付前缺少质量把关 | [公文自检 · crb-doc-review](crb-doc-review/SKILL.md) | 问题诊断、改写建议与复核清单（现有华润饮料场景版本） |
@@ -42,7 +42,7 @@
 
 | 新增能力 | 来源版本 | 本轮状态 |
 |---|---|---|
-| bobo-prompt-master | 3.0.0 | 已公开提示词工作流与42条参考套路；本机桌宠扩展不随包发布 |
+| bobo-prompt-master | 4.0.0 | [说、问、定实战手册](bobo-prompt-master/references/field-guide.md)，初阶9条、高阶13条，保留原42条参考指令 |
 | bobo-mining | 源包未声明版本号 | 已公开访谈、PRD、归档与一键版参考 |
 | bobo-sales | 2.0.0 | 已公开研判流程、参考框架、模板与评分脚本 |
 
